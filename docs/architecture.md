@@ -31,21 +31,72 @@ Teknoloji adları özel isim olduğu için özgün yazımlarıyla bırakıldı; 
 
 ## 🏗️ Mimari yaklaşım
 
-* **4 Katmanlı Clean Architecture:** Sunucu tarafı `Domain`, `Application`, `Infrastructure` ve `API` katmanlarına ayrılır. Ortak yanıt sözleşmesi ve merkezi hata yönetimi tüm istemcilere tutarlı bir API yüzeyi sunar.
-* **Rol Tabanlı Yetkilendirme (RBAC) ve Canlı Erişim Eşitlemesi:** Yönetici, eğitmen ve öğrenci rolleri ayrı yetki sınırlarına sahiptir (eğitmen yalnızca kendi deneme ve içerik alanını yönetir). Panelde yapılan paket, özellik ve kota değişiklikleri canlı erişim sinyali sayesinde açık mobil uygulamalara yeniden başlatma veya mağaza güncellemesi gerekmeden anında yansır.
-* **Değiştirilemez (Immutable) Deneme ve İdempotent Puanlama:** Yayınlanan her deneme kilitli bir sürüm kopyası oluşturur; aktif oturumlar sonraki taslak düzenlemelerinden etkilenmez. TP puanlama, günlük seri/dondurma ve cevap kayıtları mükerrer işlem üretmeyecek biçimde tekillik (idempotency) kuralları ve gece yarısı arka plan işçileriyle yürütülür. Sorular, biriken benzersiz ilk öğrenci cevaplarına göre 5 kademeli zorluk sisteminde günlük otomatik değerlendirilir.
-* **Ortak İçerik ve Native Çizim Mimarisi:** Soru, şık, çözüm ve LaTeX formül kuralları mobil ekran ile web panelindeki canlı mobil önizleme arasında ortaktır. Kalem çizimleri doğrudan iOS PencilKit ve Android Ink API yüzeyinde işlenir; içerik sürümü ve referans ekran ölçüsüyle cihazda saklanarak soru metni güncellemelerinde kayma veya çakışma önlenir.
+<details>
+<summary><strong>4 Katmanlı Clean Architecture</strong></summary>
+
+Sunucu tarafı `Domain`, `Application`, `Infrastructure` ve `API` katmanlarına ayrılır. Ortak yanıt sözleşmesi ve merkezi hata yönetimi tüm istemcilere tutarlı bir API yüzeyi sunar.
+
+</details>
+
+<details>
+<summary><strong>Rol Tabanlı Yetkilendirme (RBAC) ve Canlı Erişim Eşitlemesi</strong></summary>
+
+Yönetici, eğitmen ve öğrenci rolleri ayrı yetki sınırlarına sahiptir (eğitmen yalnızca kendi deneme ve içerik alanını yönetir). Panelde yapılan paket, özellik ve kota değişiklikleri canlı erişim sinyali sayesinde açık mobil uygulamalara yeniden başlatma veya mağaza güncellemesi gerekmeden anında yansır.
+
+</details>
+
+<details>
+<summary><strong>Değiştirilemez (Immutable) Deneme ve İdempotent Puanlama</strong></summary>
+
+Yayınlanan her deneme kilitli bir sürüm kopyası oluşturur; aktif oturumlar sonraki taslak düzenlemelerinden etkilenmez. TP puanlama, günlük seri/dondurma ve cevap kayıtları mükerrer işlem üretmeyecek biçimde tekillik (idempotency) kuralları ve gece yarısı arka plan işçileriyle yürütülür. Sorular, biriken benzersiz ilk öğrenci cevaplarına göre 5 kademeli zorluk sisteminde günlük otomatik değerlendirilir.
+
+</details>
+
+<details>
+<summary><strong>Ortak İçerik ve Native Çizim Mimarisi</strong></summary>
+
+Soru, şık, çözüm ve LaTeX formül kuralları mobil ekran ile web panelindeki canlı mobil önizleme arasında ortaktır. Kalem çizimleri doğrudan iOS PencilKit ve Android Ink API yüzeyinde işlenir; içerik sürümü ve referans ekran ölçüsüyle cihazda saklanarak soru metni güncellemelerinde kayma veya çakışma önlenir.
+
+</details>
 
 ## 🔐 Güvenlik, ödeme ve veri sınırları
 
-* **Oturum ve API Güvenliği:** Kriptografik opak oturum token'larının veritabanında yalnızca **SHA-256** özeti tutulur. Web panelinde `HttpOnly / SameSite=Strict` çerez ve Origin doğrulaması, mobilde güvenli cihaz deposu (`Secure Store`) kullanılır; kimlik bilgisi yalnızca sunucu oturumundan okunur. Giriş, şifre sıfırlama, erişim kodu, mağaza doğrulama ve deneme akışlarında uç bazlı hız sınırlama (**Rate Limiting**) uygulanır.
-* **Sunucu Otoritesi ve Mağaza Webhook Doğrulaması:** Cevap doğruluğu, puanlama, günlük ücretsiz soru/çözüm kotası, ödüllü reklam hakkı ve içerik erişimi yalnızca sunucuda belirlenir. Apple App Store ve Google Play satın almaları ile abonelik bildirimleri (**webhook**) sağlayıcı imzasıyla sunucuda doğrulanır ve tekrarlanan bildirimler ikinci kez işlenmez.
-* **Gizlilik Odaklı Teşhis ve Yerel Çizimler:** Uygulama içi hata izleme ile giriş/reklam akışı başarı oranı takibi; ad, e-posta, IP veya cihaz kimliği gibi kişisel veriler toplamadan sabit hata kodlarıyla çalışır. Kalem notları hiçbir zaman sunucuya gönderilmez, yalnızca cihazda saklanır.
+<details>
+<summary><strong>Oturum ve API Güvenliği</strong></summary>
+
+Kriptografik opak oturum token'larının veritabanında yalnızca **SHA-256** özeti tutulur. Web panelinde `HttpOnly / SameSite=Strict` çerez ve Origin doğrulaması, mobilde güvenli cihaz deposu (`Secure Store`) kullanılır; kimlik bilgisi yalnızca sunucu oturumundan okunur. Giriş, şifre sıfırlama, erişim kodu, mağaza doğrulama ve deneme akışlarında uç bazlı hız sınırlama (**Rate Limiting**) uygulanır.
+
+</details>
+
+<details>
+<summary><strong>Sunucu Otoritesi ve Mağaza Webhook Doğrulaması</strong></summary>
+
+Cevap doğruluğu, puanlama, günlük ücretsiz soru/çözüm kotası, ödüllü reklam hakkı ve içerik erişimi yalnızca sunucuda belirlenir. Apple App Store ve Google Play satın almaları ile abonelik bildirimleri (**webhook**) sağlayıcı imzasıyla sunucuda doğrulanır ve tekrarlanan bildirimler ikinci kez işlenmez.
+
+</details>
+
+<details>
+<summary><strong>Gizlilik Odaklı Teşhis ve Yerel Çizimler</strong></summary>
+
+Uygulama içi hata izleme ile giriş/reklam akışı başarı oranı takibi; ad, e-posta, IP veya cihaz kimliği gibi kişisel veriler toplamadan sabit hata kodlarıyla çalışır. Kalem notları hiçbir zaman sunucuya gönderilmez, yalnızca cihazda saklanır.
+
+</details>
 
 ## ⚡ Performans, önbellek ve yayın disiplini
 
-* **Sürüm Kontrollü SQLite Önbelleği ve Sorgu Optimizasyonu:** Tek sürüm kontrolüyle değişmeyen katalog, harita, takvim ve soru içerikleri iOS ve Android'de yerel SQLite önbelleğinden okunur; böylece ağ trafiği önemli ölçüde azalır. Yüksek hacimli soru havuzu, liderlik sıralaması ve özet istatistik sorgularında dar indeksli SQL projeksiyonları, sayfalama ve kısa ömürlü önbellek kullanılır.
-* **Kesintisiz Güncelleme ve Yayın Kontrolü:** Uyumlu JS/arayüz güncellemeleri `Expo Updates (OTA)` ile kullanıcının aktif çalışmasını bölmeden uygulanır; native güncelleme gerektiren yeni mağaza sürümleri ise uygulama içi sürüm kontrolüyle isteğe bağlı veya zorunlu pencere olarak duyurulur. Değişiklikler otomatik doğrulama kontrollerinden ve kontrollü yayın adımlarından geçirilerek canlıya alınır.
+<details>
+<summary><strong>Sürüm Kontrollü SQLite Önbelleği ve Sorgu Optimizasyonu</strong></summary>
+
+Tek sürüm kontrolüyle değişmeyen katalog, harita, takvim ve soru içerikleri iOS ve Android'de yerel SQLite önbelleğinden okunur; böylece ağ trafiği önemli ölçüde azalır. Yüksek hacimli soru havuzu, liderlik sıralaması ve özet istatistik sorgularında dar indeksli SQL projeksiyonları, sayfalama ve kısa ömürlü önbellek kullanılır.
+
+</details>
+
+<details>
+<summary><strong>Kesintisiz Güncelleme ve Yayın Kontrolü</strong></summary>
+
+Uyumlu JS/arayüz güncellemeleri `Expo Updates (OTA)` ile kullanıcının aktif çalışmasını bölmeden uygulanır; native güncelleme gerektiren yeni mağaza sürümleri ise uygulama içi sürüm kontrolüyle isteğe bağlı veya zorunlu pencere olarak duyurulur. Değişiklikler otomatik doğrulama kontrollerinden ve kontrollü yayın adımlarından geçirilerek canlıya alınır.
+
+</details>
 
 > [!NOTE]
 > Bu depo ürün tanıtımıdır; tüm iç geliştirme süreçlerinin dökümü veya kaynak kod dağıtımı değildir.
