@@ -2,44 +2,50 @@
 
 [← Uygulama tanıtımına dön](../README.md)
 
-Bu sayfa portföy ziyaretçilerine ürünün genel yapısını anlatır. Kaynak kodu, özel proje belgeleri, üretim ayarları ve kurulum adımları paylaşılmaz.
+Bu sayfa portföy ziyaretçilerine ürünün genel teknik mimarisini anlatır. Kaynak kodu, özel proje belgeleri, üretim ayarları ve kurulum adımları paylaşılmaz.
 
 ## 🧩 Bir ürün, birbirini tamamlayan üç deneyim
 
-📱 **Mobil uygulama**, adayın soru çözme, deneme, harita, not alma ve ilerleme takibi alanıdır.
+📱 **Mobil uygulama**, adayın soru çözme, deneme, harita, kalemle not alma ve ilerleme takibi alanıdır.
 
-🖥️ **Web yönetim paneli**, bu deneyimi besleyen içerik ve hesap yönetimini sağlar.
+🖥️ **Web yönetim paneli**, bu deneyimi besleyen içerik, rol ve operasyon yönetimini sağlar.
 
-🌐 **Tanıtım sitesi**, ürünü ve mağaza bağlantılarını ziyaretçiye sunar.
+🌐 **Tanıtım sitesi**, ürünü, SSS ve yasal bilgi sayfalarını ziyaretçiye sunar.
 
-Mobil uygulama ve yönetim paneli aynı sunucuyla iletişim kurar. İçerik, değerlendirme ve erişim kuralları böylece ortak bir temelde yönetilir.
+Mobil uygulama, yönetim paneli ve tanıtım sitesi aynı sunucuyla iletişim kurar. İçerik, değerlendirme, rol yetkileri ve erişim kuralları böylece ortak bir temelde yönetilir.
 
 ## 🛠️ Teknoloji tercihleri
 
 | Alan | Ne işe yarar | Kullanılan teknoloji |
 | --- | --- | --- |
-| 📱 Mobil uygulama | Tek kod tabanından iPhone ve Android uygulaması | React Native, Expo, TypeScript |
-| 🖥️ Yönetim paneli | Tarayıcıda çalışan içerik ve hesap yönetimi | React, Vite, Tailwind CSS |
-| 🧠 Sunucu servisleri | Soru, deneme, puan ve üyelik kurallarını yürüten ortak sunucu | ASP.NET Core, C#, Entity Framework Core |
-| 🗄️ Veritabanı | Hesap, içerik ve ilerleme kayıtlarının tutulduğu yer | SQL Server |
-| 🤖 Android'de hızlı içerik | Bazı içeriklerin cihazda saklanıp daha hızlı açılması | SQLite (cihaz içi veritabanı) |
-| ✍️ Tablette çizim | Kalemle yazarken gecikmesiz, cihaza özgü çizim yüzeyi | Android Ink, Apple PencilKit |
+| 📱 **Mobil uygulama** | Tek kod tabanından iPhone ve Android uygulaması | React Native, Expo, TypeScript, Zustand, Reanimated |
+| 🖥️ **Yönetim paneli ve tanıtım sitesi** | Tarayıcıda çalışan yönetim arayüzü ve tanıtım sitesi | React 19, Vite, TypeScript, Tailwind CSS |
+| 🧠 **Sunucu servisleri** | Soru, deneme, puan, rol ve üyelik kurallarını yürüten ortak sunucu | .NET 9, ASP.NET Core Web API, C#, Entity Framework Core |
+| 🗄️ **Veritabanı** | Hesap, içerik, deneme, abonelik ve ilerleme kayıtları | Microsoft SQL Server |
+| ⚡ **Cihaz içi hızlı önbellek** | İstek sayısını azaltan, sürüm kontrollü yerel okuma önbelleği | SQLite (iOS ve Android) |
+| ✍️ **Tablette native çizim** | Kalemle yazarken gecikmesiz, cihaza özgü çizim yüzeyi | Apple PencilKit (Swift), Android Ink API (Kotlin) |
+| 🔐 **Kimlik ve mağaza ödemeleri** | Sosyal giriş ve sunucu doğrulamalı uygulama içi satın alma | Apple Sign-In, Google Sign-In, Expo IAP |
+| 🔄 **Güncelleme ve teşhis** | Kesintisiz uygulama güncellemeleri ve gizlilik odaklı hata takibi | Expo Updates (EAS OTA), Sıfır-PII Uygulama İçi Teşhis |
 
 Teknoloji adları özel isim olduğu için özgün yazımlarıyla bırakıldı; ne işe yaradıkları yanlarında açıklandı.
 
 ## 🏗️ Mimari yaklaşım
 
-Sunucu tarafı; istek giriş noktaları, uygulama iş kuralları, veri modelleri ve veritabanı erişimi olarak dört katmana ayrılır. Web ve mobil aynı ürün dilini paylaşır; arayüz bileşenleri her platformun ihtiyaçlarına göre geliştirilir.
+* **4 Katmanlı Clean Architecture:** Sunucu tarafı `Domain`, `Application`, `Infrastructure` ve `API` katmanlarına ayrılır. Ortak yanıt sözleşmesi ve merkezi hata yönetimi tüm istemcilere tutarlı bir API yüzeyi sunar.
+* **Rol Tabanlı Yetkilendirme (RBAC) ve Canlı Erişim Eşitlemesi:** Yönetici, eğitmen ve öğrenci rolleri ayrı yetki sınırlarına sahiptir (eğitmen yalnızca kendi deneme ve içerik alanını yönetir). Panelde yapılan paket, özellik ve kota değişiklikleri canlı erişim sinyali sayesinde açık mobil uygulamalara yeniden başlatma veya mağaza güncellemesi gerekmeden anında yansır.
+* **Değiştirilemez (Immutable) Deneme ve İdempotent Puanlama:** Yayınlanan her deneme kilitli bir sürüm kopyası oluşturur; aktif oturumlar sonraki taslak düzenlemelerinden etkilenmez. TP puanlama, günlük seri/dondurma ve cevap kayıtları mükerrer işlem üretmeyecek biçimde tekillik (idempotency) kuralları ve gece yarısı arka plan işçileriyle yürütülür. Sorular, biriken benzersiz ilk öğrenci cevaplarına göre 5 kademeli zorluk sisteminde günlük otomatik değerlendirilir.
+* **Ortak İçerik ve Native Çizim Mimarisi:** Soru, şık, çözüm ve LaTeX formül kuralları mobil ekran ile web panelindeki canlı mobil önizleme arasında ortaktır. Kalem çizimleri doğrudan iOS PencilKit ve Android Ink API yüzeyinde işlenir; içerik sürümü ve referans ekran ölçüsüyle cihazda saklanarak soru metni güncellemelerinde kayma veya çakışma önlenir.
 
-Soru, şık ve çözüm gösteriminde ortak belge kuralları; yönetim arayüzünde tekrar kullanılan bileşenler; mobilde ise soru, deneme ve harita akışlarının ortak parçaları kullanılır.
+## 🔐 Güvenlik, ödeme ve veri sınırları
 
-## 🔐 Veri ve erişim sınırları
+* **Oturum ve API Güvenliği:** Kriptografik opak oturum token'larının veritabanında yalnızca **SHA-256** özeti tutulur. Web panelinde `HttpOnly / SameSite=Strict` çerez ve Origin doğrulaması, mobilde güvenli cihaz deposu (`Secure Store`) kullanılır; kimlik bilgisi yalnızca sunucu oturumundan okunur. Giriş, şifre sıfırlama, erişim kodu, mağaza doğrulama ve deneme akışlarında uç bazlı hız sınırlama (**Rate Limiting**) uygulanır.
+* **Sunucu Otoritesi ve Mağaza Webhook Doğrulaması:** Cevap doğruluğu, puanlama, günlük ücretsiz soru/çözüm kotası, ödüllü reklam hakkı ve içerik erişimi yalnızca sunucuda belirlenir. Apple App Store ve Google Play satın almaları ile abonelik bildirimleri (**webhook**) sağlayıcı imzasıyla sunucuda doğrulanır ve tekrarlanan bildirimler ikinci kez işlenmez.
+* **Gizlilik Odaklı Teşhis ve Yerel Çizimler:** Uygulama içi hata izleme ile giriş/reklam akışı başarı oranı takibi; ad, e-posta, IP veya cihaz kimliği gibi kişisel veriler toplamadan sabit hata kodlarıyla çalışır. Kalem notları hiçbir zaman sunucuya gönderilmez, yalnızca cihazda saklanır.
 
-Kimlik doğrulama, cevap değerlendirmesi, puanlama ve içerik erişiminde sunucu belirleyicidir. Desteklenen Android istemcilerde bazı içerik okumaları yerel depoyla hızlandırılır; bu, tüm platformlarda tam çevrimdışı soru çözümü anlamına gelmez. Kalem notlarının cihazda tutulması, hesap ve ilerleme verilerinin sunucu akışından ayrıdır.
+## ⚡ Performans, önbellek ve yayın disiplini
 
-## 🎯 Geliştirme odağı
+* **Sürüm Kontrollü SQLite Önbelleği ve Sorgu Optimizasyonu:** Tek sürüm kontrolüyle değişmeyen katalog, harita, takvim ve soru içerikleri iOS ve Android'de yerel SQLite önbelleğinden okunur; böylece ağ trafiği önemli ölçüde azalır. Yüksek hacimli soru havuzu, liderlik sıralaması ve özet istatistik sorgularında dar indeksli SQL projeksiyonları, sayfalama ve kısa ömürlü önbellek kullanılır.
+* **Kesintisiz Güncelleme ve Yayın Kontrolü:** Uyumlu JS/arayüz güncellemeleri `Expo Updates (OTA)` ile kullanıcının aktif çalışmasını bölmeden uygulanır; native güncelleme gerektiren yeni mağaza sürümleri ise uygulama içi sürüm kontrolüyle isteğe bağlı veya zorunlu pencere olarak duyurulur. Değişiklikler otomatik doğrulama kontrollerinden ve kontrollü yayın adımlarından geçirilerek canlıya alınır.
 
-Okunabilir soru ekranları, tekrar kullanılabilir bileşenler, büyük listelerde sayfalama, kontrollü içerik okuması ve platforma uygun dokunma deneyimi ürünün başlıca mühendislik konularıdır. Cihaza özgü çizim davranışları ayrıca test gerektirir.
-
-Uygulama içi güncellemeler yalnız uyumlu paketlerde kullanılır; cihaza özgü değişiklikler yeni mağaza paketi gerektirebilir. Bu depo ürün tanıtımıdır; tüm sürümlerin teknik kabul kaydı veya kaynak kod dağıtımı değildir.
-
+> [!NOTE]
+> Bu depo ürün tanıtımıdır; tüm iç geliştirme süreçlerinin dökümü veya kaynak kod dağıtımı değildir.

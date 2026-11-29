@@ -4,7 +4,7 @@
 
 ### 🎯 Hazırlığını gör. Eksiklerini tamamla. Hedefine odaklan.
 
-Soru çözümü, deneme, haritayla öğrenme ve çalışma takibi tek uygulamada.
+5.000+ soru, genel ve branş denemeleri, interaktif Türkiye haritası, tablet kalem modu ve çalışma takibi tek uygulamada.
 
 <a href="https://apps.apple.com/tr/app/kpss-odak/id6816253961?l=tr"><img src="assets/app-store.svg" alt="App Store’dan indir" width="216" height="66" /></a>&nbsp;&nbsp;
 <a href="https://play.google.com/store/apps/details?id=com.bksstudio.kpssodak"><img src="assets/google-play.svg" alt="Google Play’den indir" width="216" height="66" /></a>
@@ -18,7 +18,7 @@ Soru çözümü, deneme, haritayla öğrenme ve çalışma takibi tek uygulamada
 
 <img src="assets/screenshots/06-hazirlik-ozeti.jpg" alt="Ana sayfada kaldığın çalışma, hızlı erişim ve hazırlık özeti" width="40%" />&nbsp;<img src="assets/screenshots/10-profil-performans.jpg" alt="Profilde performans ve günlük hedef takibi" width="40%" />
 
-📱&nbsp;iPhone&nbsp;ve&nbsp;Android &nbsp;&nbsp; ✍️&nbsp;Telefon&nbsp;ve&nbsp;tablet &nbsp;&nbsp; 🇹🇷&nbsp;Türkçe&nbsp;deneyim
+📱&nbsp;iPhone&nbsp;ve&nbsp;Android &nbsp;&nbsp; ✍️&nbsp;Telefon&nbsp;ve&nbsp;tablet &nbsp;&nbsp; 📚&nbsp;5.000+&nbsp;soru &nbsp;&nbsp; 🇹🇷&nbsp;Türkçe&nbsp;deneyim
 
 </div>
 
@@ -64,15 +64,15 @@ Ne çözeceğini aramakla, yanlışlarını toplamakla veya nerede kaldığını
 
 ### Ne çalışacağını bilerek başla
 
-Tarih, Coğrafya, Türkçe, Matematik, Vatandaşlık ve Güncel Bilgiler; ders → konu → alt konu düzeninde.
+Tarih, Coğrafya, Türkçe, Matematik, Vatandaşlık ve Güncel Bilgiler; 5.000'den fazla soru, ders → konu → alt konu düzeninde.
 
-- 🏠 **Ana sayfa:** Çözdüğün soruları, doğru–yanlış sayını ve başarını bir arada gör.
-- ▶️ **Kaldığın yerden devam:** Son çalışmana tek dokunuşla dön.
-- 📊 **Konu ilerlemesi:** Tamamladığın ve sıradaki başlıkları gör.
-- 🔀 **Konu veya karışık çözüm:** Tek başlığa odaklan ya da alanını genişlet.
-- ⚡ **Hızlı çözüm:** Farklı konulardan, önce çözmediğin sorularla başla.
-- 🎛️ **Sınav ve yıl filtreleri:** Hangi yılda kaç soru olduğunu görerek listeyi daralt.
-- 📝 **Çıkmışlara benzer sorular:** Sınav tarzında hazırlanmış özgün sorularla çalış. Ücretsiz üyelere günlük soru hakkı tanımlanabilir; hakkın bittiğinde nedenini ve seçeneklerini açıkça görürsün.
+- 🏠 **Ana sayfa ve hazırlık özeti:** Çözdüğün soruları, doğru–yanlış dağılımını, genel başarı oranını ve hedef sınav geri sayımını bir arada gör.
+- ▶️ **Kaldığın yerden devam:** Son çalıştığın derse ve oturuma tek dokunuşla dön.
+- 📊 **3 seviyeli müfredat ve ilerleme:** Dairesel konu ilerleme göstergeleri ve alt konu tamamlama çubuklarıyla tamamladığın ve sıradaki başlıkları takip et.
+- 🔀 **6 ayrı çalışma havuzu:** Tüm sorular, Çıkmışlara Benzer, Hatalarım, Kaydedilenler, Karışık Hızlı Çözüm (önce çözmediğin soruları öne çıkarır) ve Haritalı Sorular.
+- 🎛️ **Dinamik sınav ve yıl filtreleri:** Sınav türü (Lisans, Ön Lisans, Ortaöğretim vb.), yıl ve çözüm durumuna göre her seçenekteki gerçek soru adedini görerek listeyi daralt.
+- 📝 **Çıkmışlara benzer sorular ve dengeli karma dağıtım:** Çok konulu karma testlerde sorular konular arasında dengeli dağıtılır; ücretsiz üyelere günlük soru hakkı tanımlanır, hak bittiğinde ödüllü reklamla ek soru kazanma veya Premium seçenekleri açıkça sunulur.
+- 🧭 **Uygulama turu:** İlk açılışta özellikleri adım adım tanıtan rehber; profil ekranından istediğin zaman yeniden açılabilir.
 
 <div align="center">
 <img src="assets/screenshots/05-konu-ilerlemesi.jpg" alt="Ders, konu ve alt konu ilerlemesi" width="32%" />&nbsp;<img src="assets/07-question-filters.jpeg" alt="Sınav, yıl ve çözüm durumu filtreleri" width="32%" />
@@ -86,13 +86,14 @@ Tarih, Coğrafya, Türkçe, Matematik, Vatandaşlık ve Güncel Bilgiler; ders �
 
 Yanıtının sonucunu hemen gör, açıklamayı açarak nedenini incele.
 
-- 📖 **Açıklamalı çözüm:** Soru, şıklar ve çözüm aynı ekranda.
-- 🧮 **Okunaklı içerik:** Kalın ve italik vurgular, görseller ve matematiksel gösterimler.
-- 🔢 **Soru numaraları:** Sorular arasında gez, doğru ve yanlışlarını bir bakışta gör.
-- 📊 **Soru istatistikleri:** Doğru çözülme oranını ve şıkların nasıl işaretlendiğini incele.
-- 🔖 **Kaydet:** Tekrar dönmek istediğin soruyu ayır.
-- 🚩 **Bildir:** Hatalı gördüğün soruyu doğrudan ilet.
-- 🏁 **Oturum özeti:** Çalışma sonunda doğru–yanlış durumunu, süreni ve kazandığın puanı gör.
+- 📖 **Her şıkkı açıklayan çözümler:** Soru, şıklar ve adım adım çözüm mantığı aynı ekranda.
+- 🧮 **Zengin metin ve LaTeX matematik:** Kalın/italik vurgular, görseller, kaydırmasız alt alta kesir ve üslü matematik gösterimleri.
+- 📄 **Ortak metinli (sözel mantık) soru kartları:** Aynı parçaya bağlı çoklu sorularda ortak metin ve soru birlikte okunur.
+- 🔢 **Numaralı soru paleti:** Sorular arasında tek dokunuşla gez; doğru, yanlış, boş ve aktif soru durumlarını anında gör.
+- 📊 **Topluluk soru istatistikleri:** Sorunun kaç kez çözüldüğünü, topluluk doğru yüzdesini ve A–E şıklarının işaretlenme dağılımını incele.
+- ⚖️ **Otomatik soru zorluğu:** Öğrenci cevap verisine göre sorular 5 kademeli zorluk derecesinde (*Çok Kolay → Çok Zor*) otomatik güncellenir ve zorluk/puan rozetleriyle sunulur.
+- 🔖 **Kaydet ve bildir:** Tekrar dönmek istediğin soruyu ayır, hatalı gördüğün soruyu doğrudan incelemeye ilet.
+- 🏁 **Oturum sonu performans özeti:** Çalışma sonunda doğru–yanlış–boş dağılımını, süreni ve kazandığın TP puanını gör.
 
 <div align="center">
 <img src="assets/03-question-solving.jpeg" alt="Soru çözümü ve cevap değerlendirmesi" width="32%" />&nbsp;<img src="assets/screenshots/07-soru-istatistikleri.jpg" alt="Doğru çözülme oranı ve şık dağılımları" width="32%" />
@@ -106,9 +107,9 @@ Yanıtının sonucunu hemen gör, açıklamayı açarak nedenini incele.
 
 Geniş havuzda dolaşmak yerine ihtiyacın olan sorularla çalış.
 
-- ❌ **Hatalarım:** Yanlış yanıtladığın sorular ders ve konu bazında toplanır. Doğru çözdüğünde listedeki durumu güncellenir.
-- 🔖 **Kaydedilenler:** Ayırdığın sorular kişisel listende kalır.
-- 🧩 **Özel Test Oluştur:** Farklı başlıkları birleştir; konulara, hatalarına veya kaydettiklerine odaklan.
+- ❌ **Hatalarım (Hata Havuzu):** Yanlış yanıtladığın sorular ders ve konu bazında otomatik toplanır; doğru çözdüğünde tekrar havuzundaki durumu güncellenir.
+- 🔖 **Kaydedilenler:** Ayırdığın sorular kişisel tekrar listende saklanır.
+- 🧩 **Özel Test Oluşturucu:** Farklı ders ve konuları birleştir; yalnızca hatalarına, kaydettiklerine veya seçtiğin başlıklara odaklanan kişisel karma test başlat.
 
 <div align="center">
 <img src="assets/screenshots/02-hatalar.jpg" alt="Ders ve konu bazında yanlış sorular" width="32%" />&nbsp;<img src="assets/screenshots/03-ozel-test.jpg" alt="Konuları seçerek özel test oluşturma" width="32%" />
@@ -122,13 +123,12 @@ Geniş havuzda dolaşmak yerine ihtiyacın olan sorularla çalış.
 
 Bütün sınavı ya da tek bir dersi çalış. Zaman yönetimi için süreli, öğrenmek için süresiz başla.
 
-- 🗂️ **Deneme kataloğu:** Genel ve branş denemelerini, önceki performansını incele.
-- ▶️ **Devam edebilme:** Yarım kalan denemene izin verilen akışta geri dön.
-- ⏳ **Gerçek süre:** Uygulamadan çıksan da süreli denemenin zamanı işlemeye devam eder.
-- ✏️ **Rahat gezinme:** Cevabını değiştir, boşalt, soruyu işaretle ve boş bıraktıklarını kontrol et.
-- 🎯 **Ayrıntılı sonuç:** Doğru, yanlış, boş, net, puan ve süreni toplamda ve ders bazında gör.
-- 🔍 **İnceleme:** Yanıtlarına ve izin verilen çözümlere geri dön.
-- 🔄 **Yeniden çöz:** Hakkın varsa denemeyi yeniden çöz; eski sonuçların ayrı kalır.
+- 🗂️ **Genel ve branş denemeleri:** 120 soruluk tam boy KPSS genel denemeleri ve 27–30 soruluk branş denemeleri; zaman yönetimi için **süreli**, öğrenme için **süresiz** çalışma.
+- 🔒 **Değiştirilemez (immutable) yayın sürümü:** Yayınlanan her deneme kilitli bir sürüm oluşturur; taslak sonradan düzenlense bile süren oturumlar ve geçmiş sonuçlar etkilenmez.
+- ⏳ **Gerçek süre ve kaldığın yerden devam:** Sunucu saatiyle eşlenen sayaç uygulamadan çıksan da işlemeye devam eder; yarım kalan denemene kaldığın yerden güvenle dön.
+- ✏️ **Rahat sınav gezinimi:** Cevabını değiştir, boşalt, soruyu işaretle ve numara paletinden boş bıraktıklarını tek bakışta kontrol et.
+- 🎯 **Ders bazlı ayrıntılı sonuç:** Toplamda ve ders bazında doğru, yanlış, boş, net (doğru − yanlış × ceza), puan ve süre analizi.
+- 🔍 **İnceleme ve yeniden çözme:** Yanıtlarını ve izin verilen çözümleri sayfa sayfa incele; hakkın varsa eski sonuçların ayrı kalarak denemeyi yeniden çöz.
 
 <div align="center">
 <img src="assets/screenshots/04-denemeler.jpg" alt="Genel ve branş denemeleri ile süreli ve süresiz çalışma" width="40%" />
@@ -142,15 +142,13 @@ Bütün sınavı ya da tek bir dersi çalış. Zaman yönetimi için süreli, ö
 
 Türkiye haritasında **81 ili** ve coğrafi hedefleri çalış; cevap kartını doğru konuma sürükle.
 
-- 🏔️ **Kategoriler:** Dağ, akarsu, göl, ova, plato ve diğer coğrafya başlıkları; iki sütunlu kart görünümünde. Geri döndüğünde liste kaldığın yerde açılır.
-- 🌋 **Göl oluşumları, UNESCO Dünya Mirası ve Akkuyu:** Müfredatla ilişkili bu konular da harita kartlarıyla çalışılır.
-- 🌾 **Tematik çalışma:** Ulaşım, çevre, hayvancılık, kalkınma projeleri ve yağış gibi kapsamlar.
-- 📍 **Farklı hedef türleri:** Nokta, akarsu çizgisi, bölge ve birden fazla ile bağlı hedefler.
-- 🔎 **Rahat gezinme:** Haritayı yakınlaştır, taşı; il adlarını ve komşu ülkeleri tercihine göre göster.
-- 💡 **İpucu:** Takıldığında cevabı gör. İpucuyla açılan hedef doğru cevap sayılmaz.
-- 🏆 **Tur takibi:** Doğru–yanlışlarını ve kalan hedefleri gör, turu baştan başlat.
-- 📖 **Coğrafya Atlası:** İl ve kategori bilgilerini, kaynak bağlantılarıyla incele.
-- ❓ **Haritalı sorular:** Harita üzerinde çoktan seçmeli sorular çöz.
+- 🏔️ **81 il ve geniş coğrafya kategorileri:** İller, dağlar, sınır aşanlar dâhil akarsular, göller, ovalar ve platolar; iki sütunlu sahne çizimli kart görünümü, tek alt kartlı başlıklarda doğrudan haritaya geçiş ve geri dönüşte liste konumunu koruma.
+- 🌋 **Müfredata özel haritalar:** Göl oluşum türleri, UNESCO Dünya Mirası alanları ve Akkuyu NGS gibi güncel konular.
+- 🌾 **Tematik çalışma:** Ulaşım, enerji, çevre, hayvancılık, kalkınma projeleri ve yağış dağılımı.
+- 📍 **4 farklı hedef geometrisi:** Nokta, çizgi (akarsu/hat), bölge (poligon) ve birden fazla ile bağlı hedefler.
+- 🔎 **Akıcı harita kontrolü:** Haritayı yakınlaştırıp taşı; il adlarını ve komşu ülkeleri tercihine göre açıp kapat; cevap kartını sürükleyip doğru konuma bırak.
+- 💡 **İpucu ve tur takibi:** Takıldığında doğru konumu gör (ipucuyla açılan hedef doğru sayılmaz); doğru–yanlışlarını ve kalan hedefleri izle.
+- 📖 **Coğrafya Atlası ve haritalı sorular:** İl ve kategori bilgilerini kaynaklarıyla incele; harita üzerinde çoktan seçmeli sorular çöz.
 
 <div align="center">
 <img src="assets/screenshots/01-haritayla-ogren.jpg" alt="Telefonda harita hedefleri ve kategori seçimi" width="28%" />&nbsp;<img src="assets/screenshots/ipad-02-haritayla-ogren.jpg" alt="Tablette sürükle bırak ile coğrafya çalışması" width="46%" />
@@ -162,14 +160,14 @@ Türkiye haritasında **81 ili** ve coğrafi hedefleri çalış; cevap kartını
 
 ### Düşünceni sorunun üzerine taşı
 
-Desteklenen tablet modunda işlemini kâğıttaki gibi sorunun üzerinde yap.
+Desteklenen tablet ve telefon modunda işlemini kâğıttaki gibi sorunun üzerinde yap.
 
-- 🖊️ **Araçlar:** Kalem, fosforlu kalem ve silgi; renk ve kalınlık seçimi.
-- 🖐️ **Gezinme modu:** Soru kâğıdını taşı ve yakınlaştır.
-- 🔠 **Yazarken cevapla:** A–E harf kutularına dokunarak şıkkını işaretle.
-- 🎚️ **Sana göre ayarlar:** Araç, renk, boyut ve kontrol düğmesinin yeri hesabında hatırlanır.
-- 💾 **Kalıcı notlar:** Karalamaların cihazında saklanır ve sunucuya gönderilmez. Aynı soruya döndüğünde seni bekler.
-- 🗃️ **Güvenli geçiş:** Soru değişirse eski notun yeni metnin üstüne binmez; önceki çalışmana arşivden bakabilirsin.
+- 🖊️ **Cihaza özgü çizim araçları:** iOS **Apple PencilKit** ve Android **Ink API** ile gecikmesiz kalem, fosforlu işaretleyici, silgi (*Sayfayı temizle* onaylı), renk ve kalınlık seçimi.
+- ↩️ **Geri al ve ileri al:** Çizim adımları arasında tam geçmiş yönetimi.
+- ✋ **Kalem algılama ve avuç içi koruması:** Kalem algılandığında parmakla yanlış çizimi kapatır; iki parmakla yakınlaştırma ve kaydırma akıcı şekilde sürer.
+- 🖐️ **Yaz ve Gezin modları:** *Yaz* modundayken A–E harf kutularına doğrudan dokunarak şıkkını işaretle; *Gezin* modunda soru kâğıdını %100–%300 yakınlaştırıp kaydır.
+- 🎚️ **Hesaba özel ayarlar:** Araç, renk, kalınlık ve yüzer kontrol düğmesinin konumu hesabında hatırlanır.
+- 💾 **Cihazda kalıcı saklama ve arşiv koruması:** Çizimler sunucuya gönderilmeden yalnızca cihazında saklanır; aynı soruya döndüğünde seni bekler. Soru içeriği güncellenirse eski notun yeni metnin üstüne binmez, salt okunur arşivde korunur.
 
 <div align="center">
 <img src="assets/screenshots/ipad-01-matematik-kalem-ve-cozum.jpg" alt="Tablet üzerinde matematik sorusu, kalemle işlem ve açıklamalı çözüm" width="74%" />
@@ -184,13 +182,13 @@ Desteklenen tablet modunda işlemini kâğıttaki gibi sorunun üzerinde yap.
 
 ### Motivasyonunu çalışma düzenine çevir
 
-- 🎯 **Günlük hedef:** Soru hedefini belirle, gün içindeki ilerlemeni izle.
-- 📆 **Çalışma takvimi:** Çalıştığın, dondurduğun ve hedefini tamamladığın günleri ay ay gör.
-- 🔥 **Çalışma serisi:** Mevcut serini, en uzun serini ve toplam aktif gününü takip et.
-- 🛡️ **Dondurma kalkanı:** Çalışamadığın günde, hakkın varsa serin otomatik korunur.
-- ⭐ **TP puanı:** İlk cevabında doğru bildiğin sorudan puan kazan; orta ve zor sorular ek puan getirir.
-- 🎁 **Günlük bonus:** Hedefini tamamladığında doğruluğuna ve serine göre bonus al.
-- 🏆 **Liderlik:** Haftalık ve tüm zamanlar sıralamasında yerini gör.
+- 🎯 **Kişiselleştirilebilir günlük hedef:** Günlük soru hedefini belirle, gün içi ilerlemeni anlık izle.
+- 📆 **Aylık çalışma takvimi:** Çalıştığın, hedefini tamamladığın ve dondurduğun günleri ay ay gör.
+- 🔥 **Çalışma serisi ve dondurma kalkanı (Freeze):** Mevcut serini, en uzun serini ve toplam aktif gününü takip et; çalışamadığın günde hakkın varsa serin gece yarısı otomatik korunur.
+- ⭐ **TP puanlama sistemi (Talim Puanı):** Sorunun ilk benzersiz doğru cevabında zorluk derecesine göre TP kazan (orta, zor ve çok zor sorular ek puan getirir); tekrar çözümlerde mükerrer puan üretilmez. İlk yanlış cevapta bakiyeni sıfırın altına düşürmeden sınırlı kesinti uygulanır.
+- 🎁 **Doğruluk ve seri çarpanlı günlük bonus:** Günlük hedefini tamamladığında o günkü doğruluk oranına (%60–%90 eşikleri) ve 3+ günlük serinin uzunluğuna göre ek TP bonusu al.
+- 🏆 **Haftalık ve tüm zamanlar liderlik:** İlk 3 podyumu, ilk 20 listesi ve kendi sıranın komşularını gör; Türkiye Pazartesi başlangıçlı haftalık ve tüm zamanlar sıralamasında yerini takip et.
+- 🏅 **Premium mühür ve profil çerçevesi:** Uygun üyeliklerde profilde ve liderlik tablosunda isteğe bağlı açılıp kapatılabilen yıldızlı Premium çerçeve ve mühür görünümü.
 
 <div align="center">
 <img src="assets/screenshots/09-calisma-serisi.jpg" alt="Çalışma serisi, günlük hedef ve aylık takvim" width="32%" />&nbsp;<img src="assets/screenshots/08-liderlik.jpg" alt="Haftalık ve tüm zamanlar liderlik sıralaması" width="32%" />
@@ -215,15 +213,14 @@ Desteklenen tablet modunda işlemini kâğıttaki gibi sorunun üzerinde yap.
 
 ### Hesabın, üyeliğin ve destek
 
-- 🔐 **Giriş:** E-posta ve şifre, desteklenen cihazlarda Apple ve Google.
-- 🔑 **Hesap güvenliği:** E-postana gelen kodla şifreni sıfırla; Apple veya Google hesabını bağla.
-- 🖼️ **Profil:** Adını, kullanıcı adını ve fotoğrafını düzenle; fotoğrafın sabit yerinde durur.
-- 🌗 **Tema:** Çalışma ortamına göre açık veya koyu görünüm.
-- 📺 **Reklam:** Ödüllü reklam yüklenemezse ekran takılı kalmaz, hata açıkça gösterilir.
-- 💎 **Üyelik:** Paketlerini ve Premium erişimini incele, satın alımını geri yükle, uygun erişim kodlarını kullan.
-- 💬 **Destek merkezi:** Talep oluştur, yanıtı uygulamada oku ve aynı talepte yazışmayı sürdür.
-- 🔄 **Güncellemeler:** Uyumlu güncellemeler açılışta otomatik uygulanır, çalışmanı yarıda kesmez.
-- 🗑️ **Hesap silme:** Hesabını Profil üzerinden sil. Mağaza aboneliğini ayrıca mağazadan iptal etmelisin.
+- 🔐 **Esnek giriş:** E-posta ve parola, **Apple ile Giriş** ve **Google ile Giriş**.
+- 🔑 **Hesap güvenliği:** 10 dakika geçerli tek kullanımlık e-posta koduyla şifre sıfırlama ve mevcut hesaba Apple/Google sağlayıcı bağlama.
+- 🖼️ **Profil ve tema:** Adını, kullanıcı adını ve fotoğrafını düzenle; açık veya koyu görünüm seç.
+- 💎 **Üyelik, yeni üye denemesi ve erişim kodları:** Paketleri ve avantajlarını incele, yeni üyelere özel süreli Premium denemesinden yararlan, satın alımını geri yükle, dönemini değiştir veya promosyon erişim kodlarını kullan.
+- 📺 **Ödüllü reklamla ek hak:** Günlük ücretsiz soru veya çözüm hakkın bittiğinde isteğe bağlı kısa bir ödüllü reklam izleyerek ek hak kazan; yeni hesaplarda ilk 24 saat geçiş reklamı gösterilmez ve reklam yüklenemezse ekran takılı kalmaz.
+- 💬 **Destek merkezi:** Uygulama içinden talep oluştur, yanıtı oku ve aynı talepte yazışmayı sürdür.
+- 🔄 **Kesintisiz güncellemeler ve sürüm bildirimi:** Uyumlu güncellemeler çalışmanı yarıda kesmeden uygulanır; yeni mağaza sürümü çıktığında uygulama içi bildirimle yönlendirilirsin.
+- 🗑️ **Hesap silme:** Hesabını Profil üzerinden silebilirsin *(mağaza aboneliği ayrıca ilgili mağazadan iptal edilir)*.
 
 > [!NOTE]
 > Özellik ve içerik erişimi seçilen pakete, içerik ayarlarına ve uygulama sürümüne göre değişebilir. Ekranlardaki kişi, sayı ve katalog bilgileri görsellerin hazırlandığı döneme aittir.
@@ -238,10 +235,10 @@ Desteklenen tablet modunda işlemini kâğıttaki gibi sorunun üzerinde yap.
 
 | | Alan | Neler var |
 | --- | --- | --- |
-| 📝 | **İçerik** | Müfredat, soru bankası, formül (LaTeX) düzenleyici anında önizlemeyle, mobil önizleme, denemeler ve sınav takvimi |
-| 🗺️ | **Haritalar** | Kategori kartları, noktaları sürükleyerek konumlama, yeni hedef ekleme, görünüm ve erişim ayarları |
-| 👥 | **Operasyon** | Kullanıcılar ve roller, üyelikler, erişim kodları, satışlar, soru bildirimleri, destek talepleri, liderlik ve seri ayarları, Çıkmışlara Benzer günlük ücretsiz hak sayısı, ödüllü reklam ve yeni hesap reklamsız süre ayarları |
-| 🛡️ | **Güvenlik ve izleme** | İşlem geçmişi, hata kodlarıyla uygulama hata izleme ve akış başarı oranları, taslak ve çakışma koruması |
+| 📝 | **İçerik** | 3 seviyeli müfredat, soru bankası, anında önizlemeli LaTeX formül düzenleyici, seçilen telefon ölçüsünde canlı mobil önizleme, genel/branş denemeleri ve sınav takvimi |
+| 🗺️ | **Haritalar** | 3 seviyeli harita yönetimi (ana kart › alt kart › harita editörü), hedefleri sürükleyerek konumlama, erişim devralma ve görünüm ayarları |
+| 👥 | **Operasyon ve Rol Sistemi** | Rol tabanlı yetkilendirme (**Yönetici**, **Eğitmen**, **Öğrenci**), paketler ve canlı erişim eşitlemesi, erişim kodları, satış raporları, soru bildirimleri, destek talepleri, liderlik ve seri/dondurma telafi yönetimi, günlük ücretsiz hak, yeni üye denemesi ve ödüllü reklam ayarları |
+| 🛡️ | **Güvenlik ve İzleme** | Salt eklenir işlem geçmişi, kişisel veri toplamayan hata kodlu uygulama hata izleme ve giriş/reklam akış başarı oranları, taslak ayrılış ve çakışma koruması |
 
 #### 🧭 Panel turu
 
@@ -251,19 +248,19 @@ Görüntüler canlı panelden alınmıştır; kişisel veri içeren ekranlar ve 
 
 <img src="assets/10-admin-dashboard.png" alt="Yönetim paneli Genel Bakış ekranı: içerik kısayolları ve sistem özeti" width="100%" />
 
-**📝 Soru Bankası.** Ders, konu ve alt konu seçilir; soru listeden açılır veya yenisi yazılır. Biçimlendirme araçları, LaTeX formülü ve seçilen telefon ölçüsünde mobil önizleme aynı sayfadadır. Taslak kaydedilebilir ya da doğrudan yayınlanır.
+**📝 Soru Bankası.** Ders, konu ve alt konu seçilir; soru listeden açılır veya yenisi yazılır. Biçimlendirme araçları, LaTeX formülü ve seçilen telefon ölçüsünde canlı mobil önizleme aynı sayfadadır. Taslak kaydedilebilir ya da doğrudan yayınlanır.
 
 <img src="assets/panel-soru-bankasi.png" alt="Soru Bankası: soru listesi, metin düzenleyici ve mobil önizleme ayarları" width="100%" />
 
-**⏱️ Denemeler.** Genel ve branş denemeleri kartlar halinde listelenir. Her kartta soru sayısı, süre, katılan öğrenci sayısı ve ortalama net görünür; deneme karttan aktif veya pasif yapılır.
+**⏱️ Denemeler.** Genel ve branş denemeleri kartlar halinde listelenir. Her kartta soru sayısı, süre, katılan öğrenci sayısı ve ortalama net görünür; deneme karttan aktif veya pasif yapılır ve kilitli sürümle yayınlanır.
 
 <img src="assets/panel-denemeler.png" alt="Denemeler: deneme kartları, katılım ve ortalama net bilgileri" width="100%" />
 
-**🗺️ Haritayla Öğren.** Her harita kategorisi bir karttır: il bulma, dağlar, akarsular, göllerin oluşumu, UNESCO Dünya Mirası, enerji ve ulaşım hatları ve diğerleri. Kartlar tek dokunuşla aktif veya pasif yapılır, alt kartları buradan düzenlenir.
+**🗺️ Haritayla Öğren.** Her harita kategorisi bir karttır: il bulma, dağlar, akarsular, göllerin oluşumu, UNESCO Dünya Mirası, enerji ve ulaşım hatları ve diğerleri. Kartlar tek dokunuşla aktif veya pasif yapılır; 3 seviyeli yapı üzerinden alt kartları ve hedefleri düzenlenir.
 
 <img src="assets/panel-harita.png" alt="Haritayla Öğren yönetimi: harita kategorisi kartları ve aktiflik durumları" width="100%" />
 
-**🩺 Hatalar ve çökmeler.** Uygulamadan gelen hatalar hata kodu, önem, sürüm ve tekrar sayısıyla listelenir; platforma, sürüme ve cihaz modeline göre süzülür. Akış başarı oranları ayrı sekmededir. Bu ekran kişisel bilgi toplamaz.
+**🩺 Hatalar ve çökmeler.** Uygulamadan gelen hatalar sabit hata kodu, önem, sürüm ve tekrar sayısıyla listelenir; platforma, sürüme ve cihaz modeline göre süzülür. Giriş ve reklam akışlarının başarı/iptal oranları ayrı sekmededir. Bu ekran kişisel veri toplamaz.
 
 <img src="assets/panel-hata-izleme.png" alt="Hatalar ve çökmeler: hata kodları, önem, durum ve sürüm listesi" width="100%" />
 
@@ -275,17 +272,17 @@ Görüntüler canlı panelden alınmıştır; kişisel veri içeren ekranlar ve 
 | | Sayfa | Ne yapılır |
 | --- | --- | --- |
 | 📚 | **Müfredat Yönetimi** | Ders, konu ve alt konu düzeni ile kapak görselleri |
-| 🚩 | **Soru Bildirimleri** | Öğrencilerin hatalı bulduğu soruların incelenmesi |
-| 📅 | **Sınav Yönetimi** | Sınav türleri ve sınav takvimi |
-| 🛡️ | **Roller** | Yönetici, eğitmen ve öğrenci yetkileri |
-| 🏆 | **Liderlik Ayarları** | Hangi rollerin sıralamaya katılacağı |
-| 🔥 | **Günlük Seri** | Seri kuralları, dondurma kalkanı ve telafi |
-| 💎 | **Abonelikler** | Paketler, özellikler, erişim ve çözüm kotası, reklam ayarları |
-| 🔑 | **Erişim Kodları** | Kod üretme ve kullanım takibi |
-| 💳 | **Satışlar** | Satış ve gelir özeti |
-| 💬 | **Destek Başvuruları** | Öğrenci taleplerini yanıtlama |
-| 🕘 | **İşlem Geçmişi** | Panelde yapılan işlemlerin kaydı |
-| ⚙️ | **Sistem Ayarları** | Servis durumu ve kaynak kullanımı |
+| 🚩 | **Soru Bildirimleri** | Öğrencilerin hatalı bulduğu soruların incelenmesi ve doğrudan düzenlenmesi |
+| 📅 | **Sınav Yönetimi** | Sınav türleri, tarihleri, soru sayıları ve süreleri |
+| 🛡️ | **Rol Sistemi (RBAC)** | Yönetici, eğitmen ve öğrenci yetki sınırları (eğitmen yalnızca kendi deneme ve içerik alanını yönetir) |
+| 🏆 | **Liderlik Ayarları** | Hangi rollerin sıralamaya katılacağı ve puanlama kuralları |
+| 🔥 | **Günlük Seri ve Dondurma** | Seri kuralları, dondurma kalkanı ve telafi önizleme/uygulama işlemleri |
+| 💎 | **Abonelik, Kota ve Reklamlar** | Paketler, özellikler, canlı erişim eşitlemesi, günlük ücretsiz hak, yeni üye denemesi ve ödüllü reklam ayarları |
+| 🔑 | **Erişim Kodları** | Tekil/toplu promosyon kodu üretme ve kullanım takibi |
+| 💳 | **Satışlar** | Para birimi ve ortam ayrımını koruyan satış ve gelir özeti |
+| 💬 | **Destek Başvuruları** | Öğrenci taleplerini yanıtlama ve durum yönetimi |
+| 🕘 | **İşlem Geçmişi** | Panelde yapılan yönetsel değişikliklerin salt eklenir kaydı (otomatik saklama ve onaylı temizleme) |
+| ⚙️ | **Sistem Ayarları** | Gerçek veritabanı kontrolüyle servis durumu ve kaynak kullanımı |
 
 </details>
 
