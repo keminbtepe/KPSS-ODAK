@@ -552,34 +552,67 @@ Hesabını Profil üzerinden silebilirsin *(mağaza aboneliği ayrıca ilgili ma
 
 ### Perde arkasındaki yönetim paneli
 
-Öğrencinin gördüğü ders, soru, harita ve denemeler web panelinden yönetilir.
+Uygulamanın tamamı tek bir web panelinden yönetilir. Öğrencinin gördüğü ders, soru, harita, deneme, sınav takvimi ve paketler burada hazırlanır; panelde yapılan değişiklik yeni sürüm yayınlamaya gerek kalmadan açık uygulamalara anında yansır.
 
 | | Alan | Neler var |
 | --- | --- | --- |
-| 📝 | **İçerik** | 3 seviyeli müfredat, soru bankası, anında önizlemeli LaTeX formül düzenleyici, seçilen telefon ölçüsünde canlı mobil önizleme, genel/branş denemeleri ve sınav takvimi |
-| 🗺️ | **Haritalar** | 3 seviyeli harita yönetimi (ana kart › alt kart › harita editörü), hedefleri sürükleyerek konumlama, erişim devralma ve görünüm ayarları |
-| 👥 | **Operasyon ve Rol Sistemi** | Rol tabanlı yetkilendirme (**Yönetici**, **Eğitmen**, **Öğrenci**), paketler ve canlı erişim eşitlemesi, erişim kodları, satış raporları, soru bildirimleri, destek talepleri, liderlik ve seri/dondurma telafi yönetimi, günlük ücretsiz hak, yeni üye denemesi ve ödüllü reklam ayarları |
-| 🛡️ | **Güvenlik ve İzleme** | Salt eklenir işlem geçmişi, kişisel veri toplamayan hata kodlu uygulama hata izleme ve giriş/reklam akış başarı oranları, taslak ayrılış ve çakışma koruması |
+| 📝 | **İçerik** | 3 seviyeli müfredat, soru bankası, anında önizlemeli LaTeX formül düzenleyici, seçilen telefon ölçüsünde canlı mobil önizleme, taslak/yayın akışı, soru bildirimleri |
+| 🗺️ | **Haritalar** | 3 seviyeli harita yönetimi (ana kart › alt kart › harita editörü); konumlar web üzerinden sürükle-bırak ile eklenir ve harita üzerinde sürüklenerek yerine oturtulur |
+| ⏱️ | **Denemeler ve sınavlar** | Genel/branş denemeleri, kilitli sürümle yayın, katılım ve ortalama net; sınav türleri, tarihleri, soru sayıları ve süreleri |
+| 💎 | **Paketler ve satış** | Ücretsiz ve Premium paketlerin özellik erişimleri, mağaza teklifleri, günlük ücretsiz hak, yeni üye denemesi, ödüllü reklam ayarları, erişim kodları ve satış özeti |
+| 🛡️ | **Roller, güvenlik ve izleme** | Rol tabanlı yetkilendirme (**Yönetici**, **Eğitmen**, **Öğrenci**), salt eklenir işlem geçmişi, kişisel veri toplamayan hata ve çökme takibi, taslak ayrılış ve çakışma koruması |
 
 #### 🧭 Panel turu
 
-Görüntüler canlı panelden alınmıştır; kişisel veri içeren ekranlar ve hesap bilgileri gösterilmez.
+Görüntüler canlı panelden alınmıştır; hesap bilgileri ve erişim kodları gizlenmiştir.
 
-**🏠 Genel Bakış.** Soru bankası, harita, deneme ve müfredat için kısayollar; soru, ders, konu ve alt konu sayıları ile derslere göre içerik dağılımı tek ekranda.
+**🏠 Genel Bakış.** Soru bankası, harita, deneme ve müfredat için kısayollar; soru, ders, konu, alt konu ve kullanıcı sayıları ile derslere göre içerik dağılımı tek ekranda.
 
 <img src="assets/10-admin-dashboard.png" alt="Yönetim paneli Genel Bakış ekranı: içerik kısayolları ve sistem özeti" width="100%" />
 
-**📝 Soru Bankası.** Ders, konu ve alt konu seçilir; soru listeden açılır veya yenisi yazılır. Biçimlendirme araçları, LaTeX formülü ve seçilen telefon ölçüsünde canlı mobil önizleme aynı sayfadadır. Taslak kaydedilebilir ya da doğrudan yayınlanır.
+**📚 Müfredat Yönetimi.** Ders, konu ve alt konu üç sütunda yan yana durur; her seviyede ekleme, düzenleme ve silme yapılır. Ders ve konulara kapak görseli yüklenir, seçilen alt konunun sorularına tek tıkla geçilir.
 
-<img src="assets/panel-soru-bankasi.png" alt="Soru Bankası: soru listesi, metin düzenleyici ve mobil önizleme ayarları" width="100%" />
+<img src="assets/panel-mufredat.png" alt="Müfredat Yönetimi: ders, konu ve alt konu sütunları ile kapak görseli alanları" width="100%" />
 
-**⏱️ Denemeler.** Genel ve branş denemeleri kartlar halinde listelenir. Her kartta soru sayısı, süre, katılan öğrenci sayısı ve ortalama net görünür; deneme karttan aktif veya pasif yapılır ve kilitli sürümle yayınlanır.
+**📝 Soru Bankası.** Soru listeden açılır veya yenisi yazılır; arama ve sınav türü filtresi listeyi daraltır. Biçimlendirme araçları, LaTeX formülü, zorluk, süre ve puan ayarları aynı sayfadadır. Sağdaki canlı önizleme soruyu seçilen telefon ölçüsünde, gündüz ya da gece temasında öğrencinin göreceği hâliyle gösterir.
+
+<img src="assets/panel-soru-bankasi.png" alt="Soru Bankası: soru listesi, metin düzenleyici ve canlı mobil önizleme" width="100%" />
+
+**🔤 Şıklar ve yayınlama.** A–E şıklarının her biri ayrı düzenleyiciyle yazılır, doğru şık işaretlenir. Soru taslağa alınabilir ya da güncellenip yayınlanır.
+
+<img src="assets/panel-soru-siklari.png" alt="Soru Bankası şıklar bölümü: A–E şıkları, doğru şık işareti ve yayın düğmeleri" width="100%" />
+
+**🚩 Soru Bildirimleri.** Öğrencilerin hatalı bulduğu sorular bekleyen, incelenen ve sonuçlanan olarak ayrılır; hata türüne göre süzülür ve soru doğrudan buradan düzeltilir.
+
+<img src="assets/panel-soru-bildirimleri.png" alt="Soru Bildirimleri: durum sekmeleri, hata türü filtresi ve bildirim listesi" width="100%" />
+
+**⏱️ Denemeler.** Genel ve branş denemeleri kartlar halinde listelenir. Her kartta soru sayısı, süre, katılan öğrenci sayısı, toplam ve ortalama net görünür; deneme karttan aktif veya pasif yapılır ve kilitli sürümle yayınlanır.
 
 <img src="assets/panel-denemeler.png" alt="Denemeler: deneme kartları, katılım ve ortalama net bilgileri" width="100%" />
 
-**🗺️ Haritayla Öğren.** Her harita kategorisi bir karttır: il bulma, dağlar, akarsular, göllerin oluşumu, UNESCO Dünya Mirası, enerji ve ulaşım hatları ve diğerleri. Kartlar tek dokunuşla aktif veya pasif yapılır; 3 seviyeli yapı üzerinden alt kartları ve hedefleri düzenlenir.
+**🗺️ Haritayla Öğren.** Her harita kategorisi bir karttır: il bulma, dağlar, akarsular, göllerin oluşumu, UNESCO Dünya Mirası, enerji ve ulaşım hatları ve diğerleri. Kartlar tek dokunuşla aktif veya pasif yapılır.
 
 <img src="assets/panel-harita.png" alt="Haritayla Öğren yönetimi: harita kategorisi kartları ve aktiflik durumları" width="100%" />
+
+**📍 Harita editörü.** Haritalar web üzerinden sürükle-bırak ile düzenlenir: yeni konum seçilip haritaya eklenir, harita üzerinde sürüklenerek yerine oturtulur. Her konum için doğru cevap, alt grup, kısa açıklama, işaret simgesi ve kaynak bağlantısı girilir; il adları ve komşu ülkelerin görünümü harita başına ayarlanır. "Öğrenci görünümü" sekmesi sonucu yayınlamadan önce gösterir.
+
+<img src="assets/panel-harita-editoru.png" alt="Harita editörü: Türkiye haritasında sürüklenebilir konumlar ve konum bilgileri paneli" width="100%" />
+
+**📅 Sınav Yönetimi.** Sınav türleri, görüntüleme sırası ve aktiflik durumu panelden belirlenir; yeni sınav türü formla eklenir. Sınav takvimi ayrı sekmededir.
+
+<img src="assets/panel-sinav-yonetimi.png" alt="Sınav Yönetimi: sınav türleri tablosu ve yeni sınav türü formu" width="100%" />
+
+**🛡️ Roller.** Yönetici, eğitmen ve öğrenci rollerinin seviyesi ve liderlik tablosuna katılımı tanımlanır. Eğitmen yalnızca kendi içerik ve deneme alanını yönetir.
+
+<img src="assets/panel-roller.png" alt="Roller: yönetici, eğitmen ve öğrenci rol tanımları" width="100%" />
+
+**💎 Abonelikler.** Ücretsiz ve Premium paketler, her paketin hangi özelliklere erişeceği ve mağaza teklifleri buradadır. Erişim ve çözüm kotası ile reklam ayarları ayrı sekmelerdedir; değişiklik açık uygulamalara canlı yansır.
+
+<img src="assets/panel-abonelikler.png" alt="Abonelikler: paketler, özellik erişimleri ve mağaza teklifleri" width="100%" />
+
+**🔑 Erişim Kodları.** Kampanya ve çalışma grupları için tekil ya da toplu Premium kodu üretilir. Her kodun kullanım sayısı, son kullanma tarihi ve durumu (kullanılabilir, süresi doldu, iptal edildi) izlenir.
+
+<img src="assets/panel-erisim-kodlari.png" alt="Erişim Kodları: kod listesi, kullanım oranı ve durum bilgisi (kodlar gizlenmiştir)" width="100%" />
 
 **🩺 Hatalar ve çökmeler.** Uygulamadan gelen hatalar sabit hata kodu, önem, sürüm ve tekrar sayısıyla listelenir; platforma, sürüme ve cihaz modeline göre süzülür. Giriş ve reklam akışlarının başarı/iptal oranları ayrı sekmededir. Bu ekran kişisel veri toplamaz.
 
@@ -592,15 +625,9 @@ Görüntüler canlı panelden alınmıştır; kişisel veri içeren ekranlar ve 
 
 | | Sayfa | Ne yapılır |
 | --- | --- | --- |
-| 📚 | **Müfredat Yönetimi** | Ders, konu ve alt konu düzeni ile kapak görselleri |
-| 🚩 | **Soru Bildirimleri** | Öğrencilerin hatalı bulduğu soruların incelenmesi ve doğrudan düzenlenmesi |
-| 📅 | **Sınav Yönetimi** | Sınav türleri, tarihleri, soru sayıları ve süreleri |
-| 🛡️ | **Rol Sistemi (RBAC)** | Yönetici, eğitmen ve öğrenci yetki sınırları (eğitmen yalnızca kendi deneme ve içerik alanını yönetir) |
 | 🏆 | **Liderlik Ayarları** | Hangi rollerin sıralamaya katılacağı ve puanlama kuralları |
 | 🔥 | **Günlük Seri ve Dondurma** | Seri kuralları, dondurma kalkanı ve telafi önizleme/uygulama işlemleri |
-| 💎 | **Abonelik, Kota ve Reklamlar** | Paketler, özellikler, canlı erişim eşitlemesi, günlük ücretsiz hak, yeni üye denemesi ve ödüllü reklam ayarları |
-| 🔑 | **Erişim Kodları** | Tekil/toplu promosyon kodu üretme ve kullanım takibi |
-| 💳 | **Satışlar** | Para birimi ve ortam ayrımını koruyan satış ve gelir özeti |
+| 💳 | **Satışlar** | Para birimi ve ortam ayrımını koruyan satış, iade ve gelir özeti |
 | 💬 | **Destek Başvuruları** | Öğrenci taleplerini yanıtlama ve durum yönetimi |
 | 🕘 | **İşlem Geçmişi** | Panelde yapılan yönetsel değişikliklerin salt eklenir kaydı (otomatik saklama ve onaylı temizleme) |
 | ⚙️ | **Sistem Ayarları** | Gerçek veritabanı kontrolüyle servis durumu ve kaynak kullanımı |
